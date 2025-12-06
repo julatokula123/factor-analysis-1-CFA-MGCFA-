@@ -1,20 +1,4 @@
-# codes for the grandmother v4 data, created at 2.10.2025
 
-# This file consists of codes for
-# 1. average scores
-# 2. reliability coefficients (Cronbach alphas) in line with such approach
-#
-# Doing studies using this database you probably work on some filtered subsamples, so
-# recalculate reliabilities for each of them in your study
-
-# Codes for factor analyses for multi-item instruments are stored in a separate file
-
-# in all of those I assume the database object is called db
-
-# MISSING: fantastic lifestyle, items 5 and 6 in CAI, Russetid (maybe more, I'm not sure)
-
-library(dplyr)
-library(psych)
 
 #############################################################################
 # BACKLASH (3 items)
